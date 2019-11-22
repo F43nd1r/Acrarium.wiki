@@ -5,7 +5,7 @@ CREATE USER acrarium IDENTIFIED BY '[[secure_password]]';
 GRANT ALL PRIVILEGES ON acrarium.* TO acrarium@localhost;
 ```
 ## Create compose file
-Create a docker-compose.yml file:
+Create a `docker-compose.yml` file:
 ```yml
 version: "3.7"
 
