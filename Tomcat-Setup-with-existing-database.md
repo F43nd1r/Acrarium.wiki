@@ -21,7 +21,7 @@ spring.jpa.database-platform=org.hibernate.dialect.MySQL57Dialect
 ```
 
 # Run application
-Download the latest release `war`, then deploy it to tomcat and start it.
+Download the latest [release `war`](https://github.com/F43nd1r/Acrarium/releases), then deploy it to tomcat and start it.
 
 
 ## Setup application
