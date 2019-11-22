@@ -7,6 +7,8 @@ GRANT ALL PRIVILEGES ON acrarium.* TO acrarium@localhost;
 ## Create compose file
 Create a docker-compose.yml file:
 ```yml
+version: "3.7"
+
 services:
     acrarium:
         image: f43nd1r/acrarium:latest
