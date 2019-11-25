@@ -1,6 +1,6 @@
 ## Create a new mysql database and user
 ```mysql
-CREATE DATABASE acrarium;
+CREATE DATABASE acrarium CHARACTER SET utf8;
 CREATE USER acrarium IDENTIFIED BY '[[secure_password]]';
 GRANT ALL PRIVILEGES ON acrarium.* TO acrarium@localhost;
 ```
@@ -10,7 +10,7 @@ GRANT ALL PRIVILEGES ON acrarium.* TO acrarium@localhost;
  3. Create a file named `application.properties` in that directory (e.g. `/home/f43nd1r/.config/acrarium/application.properties`):
 ```properties
 # spring.datasource.url=jdbc:mysql://<sql host>:<sql port>/<database name>?useSSL=false, e.g.
-spring.datasource.url=jdbc:mysql://localhost:3306/acra?useSSL=false
+spring.datasource.url=jdbc:mysql://localhost:3306/acrarium?useSSL=false
 # spring.datasource.username=<sql user name>, e.g.
 spring.datasource.username=acrarium
 # spring.datasource.password=<sql user password>, e.g.
