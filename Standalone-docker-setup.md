@@ -20,7 +20,6 @@ services:
     acrarium:
         image: f43nd1r/acrarium:latest
         container_name: acrarium
-        network_mode: host
         ports:
           - 8080:8080
         environment:
