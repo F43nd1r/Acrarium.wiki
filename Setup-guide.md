@@ -1,7 +1,7 @@
 # Setup Guide
 
 ## 0. Notes
-This is the recommended setup. Acrarium can work with [an existing database](Configure-existing-database.md), your own [Tomcat instance](Tomcat-setup.md) or in [Standalone mode](Standalone-setup.md). If you're not following the recommended setup, you should still read it as information is not duplicated into the other guides.
+This is the recommended setup. Acrarium can work with [an existing database](Configure-existing-database), your own [Tomcat instance](Tomcat-setup) or in [Standalone mode](Standalone-setup). If you're not following the recommended setup, you should still read it as information is not duplicated into the other guides.
 
 ## 1. Prerequisites
 Install `docker` and `docker-compose`. It is helpful to be familiar with these tools.

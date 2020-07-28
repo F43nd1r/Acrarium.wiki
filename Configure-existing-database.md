@@ -14,7 +14,7 @@ GRANT ALL PRIVILEGES ON acrarium.* TO acrarium@localhost;
 Follow 2.a if using docker, 2.b otherwise.
 
 ### 2.a Adjust docker-compose
-Use the default docker-compose from Step 2 of the [Setup guide](Setup-guide.md).
+Use the default docker-compose from Step 2 of the [Setup guide](Setup-guide).
 
 Then add 
 ```yaml
