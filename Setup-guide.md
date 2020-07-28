@@ -1,10 +1,54 @@
-Acrarium can be set up in various ways. Most require an already setup mysql instance. 
+# Setup Guide
 
-Choose one of the following combinations:
+## 0. Notes
+This is the recommended setup. Acrarium can work with [an existing database](Configure-existing-database.md), your own [Tomcat instance](Tomcat-setup.md) or in [Standalone mode](Standalone-setup.md). If you're not following the recommended setup, you should still read it as information is not duplicated into the other guides.
 
+## 1. Prerequisites
+Install `docker` and `docker-compose`. It is helpful to be familiar with these tools.
 
-| | Mysql database ready | Need a database |
-| --- | --- | --- |
-| Docker | [Docker with existing database](Docker-setup-with-existing-database) | [Docker + Database](Standalone-docker-setup) _(recommended for simplicity)_|
-| Tomcat | [Tomcat with existing database](Tomcat-Setup-with-existing-database) | - |
-| Standalone | [Standalone with existing database](Standalone-setup-with-existing-database) | - |
+## 2. Create compose file
+Create a `docker-compose.yml` file:
+
+ ```yml
+version: "3.7"
+
+services:
+    database:
+        image: mysql
+        container_name: database    
+        environment:
+        MYSQL_ROOT_PASSWORD: [[root_password]]
+        MYSQL_DATABASE: acrarium
+        MYSQL_USER: acrarium
+        MYSQL_PASSWORD: [[secure_password]]
+        expose:
+         - "3306"
+        volumes:
+         - acrarium_data:/var/lib/mysql
+    acrarium:
+        image: f43nd1r/acrarium:latest
+        container_name: acrarium
+        depends_on:
+         - database
+        ports:
+         - 8080:8080
+        environment:
+            SPRING_DATASOURCE_URL: jdbc:mysql://database:3306/acrarium?useSSL=false&allowPublicKeyRetrieval=true&useLegacyDatetimeCode=false&serverTimezone=UTC
+            SPRING_DATASOURCE_USERNAME: acrarium
+            SPRING_DATASOURCE_PASSWORD: [[secure_password]]
+            SPRING_JPA_DATABASE-PLATFORM: org.hibernate.dialect.MySQL57Dialect
+      
+volumes:
+    acrarium_data:
+```
+
+Replace passwords with your own values.
+
+## 3. Start application
+Ensure docker and docker-compose are working, then run
+```bash
+docker-compose up
+```
+
+## 4. Setup application
+Go to `localhost:8080` and follow instructions to create your first account. After logging in you will be able to create your first app.
