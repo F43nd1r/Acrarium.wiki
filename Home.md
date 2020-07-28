@@ -1,5 +1,5 @@
 # Pages
 
-- [Setup guide](Setup-guide.md)
-- [Notes on Acralyzer](Acralyzer.md)
-- [Optional Features](Optional-features.md)
+- [Setup guide](Setup-guide)
+- [Notes on Acralyzer](Acralyzer)
+- [Optional Features](Optional-features)
