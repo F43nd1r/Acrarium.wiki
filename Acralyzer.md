@@ -11,6 +11,7 @@
 # Migration
 1. Follow the [Setup Guide](Setup-guide)
 2. Log into Acrarium with an admin account
-Repeat for each app:
+
+   **Repeat for each app:**
 3. Click "Import from Acralyzer" and fill in the info, then click "Create"
 4. Update your app with the configuration presented
