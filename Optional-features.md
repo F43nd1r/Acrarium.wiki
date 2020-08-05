@@ -1,7 +1,16 @@
 # Optional Features
 
-All configuration options in this file are given in the form `this.is.a.property`. To configure those using environment variables, e.g. in `docker-compose.yml` those options have to be converted to uppercase: `THIS_IS_A_PROPERTY`.
+All configuration options in this file are given in the form `this.is.a.property`. To configure those using environment variables, e.g. in `docker-compose.yml` those options have to be converted to an environment variable name.
 
+To convert a property name in the canonical-form to an environment variable name you can follow these rules:
+
+* Replace dots (.) with underscores (_).
+* Remove any dashes (-).
+* Convert to uppercase.
+
+For example, the configuration property spring.main.log-startup-info would be an environment variable named SPRING_MAIN_LOGSTARTUPINFO.
+
+> See [(Spring) Binding from Environment Variables](https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-external-config-relaxed-binding-from-environment-variables)
 
 ## Mail notifications
 
