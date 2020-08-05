@@ -2,6 +2,7 @@
 
 All configuration options in this file are given in the form `this.is.a.property`. To configure those using environment variables, e.g. in `docker-compose.yml` those options have to be converted to uppercase: `THIS_IS_A_PROPERTY`.
 
+
 ## Mail notifications
 
 To enable mail notifications a mail server (e.g. `postfix`) is needed.
