@@ -17,10 +17,10 @@ services:
         image: mysql
         container_name: database    
         environment:
-        MYSQL_ROOT_PASSWORD: [[root_password]]
-        MYSQL_DATABASE: acrarium
-        MYSQL_USER: acrarium
-        MYSQL_PASSWORD: [[secure_password]]
+            MYSQL_ROOT_PASSWORD: [[root_password]]
+            MYSQL_DATABASE: acrarium
+            MYSQL_USER: acrarium
+            MYSQL_PASSWORD: [[secure_password]]
         expose:
          - "3306"
         volumes:
