@@ -38,7 +38,7 @@ services:
             SPRING_DATASOURCE_URL: jdbc:mysql://database:3306/acrarium?useSSL=false&allowPublicKeyRetrieval=true&useLegacyDatetimeCode=false&serverTimezone=UTC
             SPRING_DATASOURCE_USERNAME: "acrarium"
             SPRING_DATASOURCE_PASSWORD: "[[secure_password]]"
-            SPRING_JPA_DATABASE-PLATFORM: org.hibernate.dialect.MySQL57Dialect
+            SPRING_JPA_DATABASEPLATFORM: org.hibernate.dialect.MySQL57Dialect
      
 volumes:
     acrarium_data: 
