@@ -14,32 +14,34 @@ version: "3.7"
 
 services:
     database:
-        image: mysql
+        image: mysql:5.7
         container_name: database    
         environment:
-            MYSQL_ROOT_PASSWORD: [[root_password]]
-            MYSQL_DATABASE: acrarium
-            MYSQL_USER: acrarium
-            MYSQL_PASSWORD: [[secure_password]]
+            MYSQL_ROOT_HOST: '%'
+            MYSQL_ROOT_PASSWORD: "[[root_password]]"
+            MYSQL_DATABASE: "acrarium"
+            MYSQL_USER: "acrarium"
+            MYSQL_PASSWORD: "[[secure_password]]"
         expose:
-         - "3306"
+            - "3306"
         volumes:
-         - acrarium_data:/var/lib/mysql
+            - acrarium_data:/var/lib/mysql
     acrarium:
         image: f43nd1r/acrarium:latest
         container_name: acrarium
         depends_on:
-         - database
+            - database
         ports:
-         - 8080:8080
+            - 8080:8080
+        restart: on-failure
         environment:
             SPRING_DATASOURCE_URL: jdbc:mysql://database:3306/acrarium?useSSL=false&allowPublicKeyRetrieval=true&useLegacyDatetimeCode=false&serverTimezone=UTC
-            SPRING_DATASOURCE_USERNAME: acrarium
-            SPRING_DATASOURCE_PASSWORD: [[secure_password]]
+            SPRING_DATASOURCE_USERNAME: "acrarium"
+            SPRING_DATASOURCE_PASSWORD: "[[secure_password]]"
             SPRING_JPA_DATABASE-PLATFORM: org.hibernate.dialect.MySQL57Dialect
-      
+     
 volumes:
-    acrarium_data:
+    acrarium_data: 
 ```
 
 Replace passwords with your own values.
