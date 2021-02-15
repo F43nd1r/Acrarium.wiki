@@ -4,7 +4,7 @@ This tutorial shows how to change the default setup to use your own database ins
 
 ## 1. Create a new mysql database and user
 ```mysql
-CREATE DATABASE acrarium CHARACTER SET utf8;
+CREATE DATABASE acrarium CHARACTER SET utf8mb4;
 CREATE USER acrarium IDENTIFIED BY '[[secure_password]]';
 GRANT ALL PRIVILEGES ON acrarium.* TO acrarium@localhost;
 ```
