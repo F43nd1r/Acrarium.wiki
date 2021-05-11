@@ -36,7 +36,7 @@ And adjust your environment:
 
 ```properties
 # spring.datasource.url=jdbc:mysql://<sql host>:<sql port>/<database name>?useSSL=false, e.g.
-spring.datasource.url=jdbc:mysql://localhost:3306/acra?useSSL=false&allowPublicKeyRetrieval=true&useLegacyDatetimeCode=false&serverTimezone=UTC
+spring.datasource.url=jdbc:mysql://localhost:3306/acrarium?useSSL=false&allowPublicKeyRetrieval=true&useLegacyDatetimeCode=false&serverTimezone=UTC
 # spring.datasource.username=<sql user name>, e.g.
 spring.datasource.username=acrarium
 # spring.datasource.password=<sql user password>, e.g.
