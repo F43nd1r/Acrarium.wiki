@@ -59,6 +59,7 @@ server.port=443
 ```
 
 ## Command line initialization
+_Since 1.5_
 
 You can create users in Acrarium from the command line using command line arguments:
 ```
