@@ -46,7 +46,7 @@ server.context-path=https://example.com:8080
 # Enable ssl
 server.ssl.enabled=true
 server.ssl.key-store=[[path]]
-server.ssl.key-store-password=[[passsword]]
+server.ssl.key-store-password=[[password]]
 server.ssl.key-alias=1[[domain]]
 server.ssl.enabled-protocols=TLSv1.2
 security.require-ssl=true
@@ -57,3 +57,13 @@ vaadin.servlet.productionMode=false
 # Change Port
 server.port=443
 ```
+
+## Command line initialization
+
+You can create users in Acrarium from the command line using command line arguments:
+```
+--create-user=[[username]] --password=[[password]] --roles=[[ADMIN,USER,API]]
+```
+The roles parameter is optional and defaults to all three.
+
+Note: This is the only way to create an API-only user.
