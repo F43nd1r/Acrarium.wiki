@@ -12,4 +12,4 @@ Download the latest [release `jar`](https://github.com/F43nd1r/Acrarium/releases
 ```bash
 java -jar acrarium-1.0.0.jar
 ```
-You can also specify a different "home" path via `-Duser.home=`
+You can also specify a different "home" path via `-Duser.home=`, which has to come before `-jar`.
