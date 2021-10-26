@@ -1,7 +1,7 @@
 # Standalone Setup
 
 ## 1. Configure application
- 1. Create a folder named `~/.config/acrarium` (e.g. `/home/f43nd1r/.config/acrarium`)
+ 1. Create a folder named `~/.config/acrarium` (e.g. `/home/f43nd1r/.config/acrarium`, see down below for different paths)
  3. Create a file named `application.properties` in that directory (e.g. `/home/f43nd1r/.config/acrarium/application.properties`)
  
 ## 2. Setup database
@@ -12,3 +12,4 @@ Download the latest [release `jar`](https://github.com/F43nd1r/Acrarium/releases
 ```bash
 java -jar acrarium-1.0.0.jar
 ```
+You can also specify a different "home" path via `-Duser.home=`
