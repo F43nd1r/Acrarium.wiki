@@ -8,7 +8,7 @@
 See [database setup](Configure-existing-database).
 
 ## 3. Run application
-Download the latest [release `jar`](https://github.com/F43nd1r/Acrarium/releases), then run it directly using java
+Download the latest [release `jar`](https://github.com/F43nd1r/Acrarium/releases), then run it directly using java 11+
 ```bash
 java -jar acrarium-1.0.0.jar
 ```
