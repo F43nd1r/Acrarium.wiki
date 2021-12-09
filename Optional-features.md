@@ -56,6 +56,8 @@ vaadin.servlet.productionMode=false
 
 # Change Port
 server.port=443
+# change bind IP (standalone only, for example with a reverse proxy in front)
+server.address=127.0.0.1
 ```
 
 ## Command line initialization
