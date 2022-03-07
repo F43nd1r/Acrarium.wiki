@@ -20,6 +20,7 @@ spring.mail.host=localhost
 spring.mail.port=25
 spring.mail.username=[[mail_user]]
 spring.mail.password=[[mail_password]]
+spring.mail.sender=[[mail_sender]]
 ```
 When this configuration is present, users can opt in to mail notifications using the UI.
 
