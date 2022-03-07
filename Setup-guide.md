@@ -45,7 +45,7 @@ volumes:
     acrarium_data: 
 ```
 
-Replace passwords with your own values.
+Replace passwords with your own values. See [optional features](Optional-features) for more options which can be set as environment variables.
 
 ## 3. Start application
 Ensure docker and docker-compose are working, then run
