@@ -1,5 +1,3 @@
-# Optional Features
-
 All configuration options in this file are given in the form `this.is.a.property`. To configure those using environment variables, e.g. in `docker-compose.yml` those options have to be converted to an environment variable name.
 
 To convert a property name in the canonical-form to an environment variable name you can follow these rules:
@@ -12,7 +10,7 @@ For example, the configuration property spring.main.log-startup-info would be an
 
 > See [(Spring) Binding from Environment Variables](https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-external-config-relaxed-binding-from-environment-variables)
 
-## Mail notifications
+# Mail notifications
 
 To enable mail notifications a mail server (e.g. `postfix`) is needed.
 ```properties
@@ -24,11 +22,11 @@ spring.mail.sender=[[mail_sender]]
 ```
 When this configuration is present, users can opt in to mail notifications using the UI.
 
-## API access
+# API access
 
 Users can be granted access to the acrarium API, which provides RESTful read-only access to its data. Available methods can be found [here](https://github.com/F43nd1r/Acrarium/blob/master/acrarium/src/main/kotlin/com/faendir/acra/rest/RestApiInterface.kt).
 
-## Health-check and other production-ready features
+# Health-check and other production-ready features
 
 Acrarium bundles [Spring Boot Actuator](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-features.html). All endpoints are disabled by default.
 
@@ -37,7 +35,9 @@ You can enable the ones you need, e.g.
 management.endpoint.health.enabled=true
 ```
 
-### Swagger API Documentation
+Actuator endpoints can be accessed with a user having `API` permissions.
+
+## Swagger API Documentation
 *Since 1.9*
 
 Acrarium bundles [SpringDoc](https://springdoc.org/). To enable the swagger UI actuator needs to run on a separate port (`8081` as an example here)
@@ -51,7 +51,7 @@ management.endpoint.openapi.enabled=true
 ```
 and reach it under `/actuator/swagger-ui/`
 
-## Advanced configuration
+# Advanced configuration
 
 Acrarium is built with Spring Boot, so most Spring Boot configuration options work as well. Some examples:
 ```properties
@@ -75,7 +75,7 @@ server.port=443
 server.address=127.0.0.1
 ```
 
-## Command line initialization
+# Command line initialization
 _Since 1.5_
 
 You can create users in Acrarium from the command line using command line arguments:
