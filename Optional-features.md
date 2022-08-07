@@ -37,6 +37,20 @@ You can enable the ones you need, e.g.
 management.endpoint.health.enabled=true
 ```
 
+### Swagger API Documentation
+*Since 1.9*
+
+Acrarium bundles [SpringDoc](https://springdoc.org/). To enable the swagger UI actuator needs to run on a separate port (`8081` as an example here)
+```properties
+management.server.port=8081
+```
+Then you can enable the swagger UI
+```properties
+management.endpoint.swagger-ui.enabled=true
+management.endpoint.openapi.enabled=true
+```
+and reach it under `/actuator/swagger-ui/`
+
 ## Advanced configuration
 
 Acrarium is built with Spring Boot, so most Spring Boot configuration options work as well. Some examples:
