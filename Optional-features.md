@@ -46,6 +46,7 @@ management.server.port=8081
 ```
 Then you can enable the swagger UI
 ```properties
+springdoc.swagger-ui.enabled=true
 management.endpoint.swagger-ui.enabled=true
 management.endpoint.openapi.enabled=true
 ```
