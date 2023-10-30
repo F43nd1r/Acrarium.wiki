@@ -26,7 +26,7 @@ services:
             - "3306"
         volumes:
             - acrarium_data:/var/lib/mysql
-        command: ['mysqld', '--character-set-server=utf8mb4', '--collation-server=utf8mb4_unicode_ci']
+        command: ['mysqld', '--character-set-server=utf8mb4', '--collation-server=utf8mb4_unicode_ci', '--max_allowed_packet=128M']
     acrarium:
         image: f43nd1r/acrarium:latest
         container_name: acrarium
