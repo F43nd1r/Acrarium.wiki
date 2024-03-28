@@ -14,7 +14,7 @@ version: "3.7"
 
 services:
     database:
-        image: mysql:5.7
+        image: mysql:8.3.0
         container_name: database    
         environment:
             MYSQL_ROOT_HOST: '%'
@@ -26,9 +26,9 @@ services:
             - "3306"
         volumes:
             - acrarium_data:/var/lib/mysql
-        command: ['mysqld', '--character-set-server=utf8mb4', '--collation-server=utf8mb4_unicode_ci', '--max_allowed_packet=128M']
+        command: ['mysqld', '--character-set-server=utf8mb4', '--collation-server=utf8mb4_unicode_ci', '--max_allowed_packet=128M', '--log-bin-trust-function-creators']
     acrarium:
-        image: f43nd1r/acrarium:latest
+        image: f43nd1r/acrarium:next
         container_name: acrarium
         depends_on:
             - database
@@ -39,7 +39,6 @@ services:
             SPRING_DATASOURCE_URL: jdbc:mysql://database:3306/acrarium?useSSL=false&allowPublicKeyRetrieval=true&useLegacyDatetimeCode=false&serverTimezone=UTC
             SPRING_DATASOURCE_USERNAME: "acrarium"
             SPRING_DATASOURCE_PASSWORD: "[[secure_password]]"
-            SPRING_JPA_DATABASEPLATFORM: org.hibernate.dialect.MySQL57Dialect
      
 volumes:
     acrarium_data: 
