@@ -40,17 +40,29 @@ Actuator endpoints can be accessed with a user having `API` permissions.
 ## Swagger API Documentation
 *Since 1.9*
 
-Acrarium bundles [SpringDoc](https://springdoc.org/). To enable the swagger UI actuator needs to run on a separate port (`8081` as an example here)
-```properties
-management.server.port=8081
-```
-Then you can enable the swagger UI
+Acrarium bundles [SpringDoc](https://springdoc.org/). Swagger UI is disabled by default.
+
+Enable it with:
 ```properties
 springdoc.swagger-ui.enabled=true
-management.endpoint.swagger-ui.enabled=true
-management.endpoint.openapi.enabled=true
 ```
-and reach it under `/actuator/swagger-ui/`
+Swagger UI is then available at `/swagger-ui.html`.
+
+It requires HTTP basic authentication by a user with the `ADMIN` role.
+
+### Swagger on a separate management port
+
+To host Swagger UI on a separate Actuator management port:
+```properties
+management.server.port=8081
+springdoc.use-management-port=true
+management.endpoints.web.exposure.include=openapi,swagger-ui
+management.endpoint.openapi.enabled=true
+management.endpoint.swagger-ui.enabled=true
+springdoc.swagger-ui.enabled=true
+```
+Swagger UI is then available at `/actuator/swagger-ui/`.
+
 
 # Advanced configuration
 
